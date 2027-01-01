@@ -85,3 +85,6 @@ summarizer.jsx
 SummarizerApp.tsx
 bin/
 *.ps1
+
+# Compiled Java classes
+*.class
